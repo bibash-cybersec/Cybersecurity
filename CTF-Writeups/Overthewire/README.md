@@ -32,10 +32,10 @@ I am using Bandit to strengthen my practical Linux and command-line skills as pa
 | Level 1  | ✅ Completed  | File handling      |
 | Level 2  | ✅ Completed  | Special characters |
 | Level 3  | ✅ Completed  | Hidden files       |
-| Level 4  | ⬜ Not started | File types         |
-| Level 5  | ⬜ Not started | Finding files      |
-| Level 6  | ⬜ Not started | File ownership     |
-| Level 7  | ⬜ Not started | Searching text     |
+| Level 4  | ✅ Not started | File types         |
+| Level 5  | ✅ Not started | Finding files      |
+| Level 6  | ✅ Not started | File ownership     |
+| Level 7  | ✅ Not started | Searching text     |
 | Level 8  | ⬜ Not started | Duplicate lines    |
 | Level 9  | ⬜ Not started | Text extraction    |
 | Level 10 | ⬜ Not started | Base64             |
