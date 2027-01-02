@@ -19,7 +19,7 @@
 | 3 | Careers in Cyber | Easy | ✅ | 16-08-2026 | I found that lots of jobs in cyber sec are still unfilled |
 | 4 | Linux Fundamentals Part 1 | Easy | ✅ | 20-8-2026 | learned ls, cd, whoami, echo, &, &&, >, >> commands |
 | 5 | Linux Fundamentals Part 2 | Easy | ✅ | 01-01-2027 | learned ls -a, touch, mkdir, cp, mv, rm |
-| 6 | Linux Fundamentals Part 3 | Easy | ⏳ | - | - |
+| 6 | Linux Fundamentals Part 3 | Easy | ✅ | 02-01-2027 | learned nano, VIM,wget,|
 | 7 | Windows Fundamentals 1 | Easy | ✅ | 21-08-2026 | learned file system, various setting, accounts and taskmanager |
 | 8 | Windows Fundamentals 2 | Easy | ✅ | 28-08-2026 | learned MSconfig, UAC setting, compmgmt, msinfo32, |
 | 9 | Windows Fundamentals 3 | Easy | ⏳ | - | - |
